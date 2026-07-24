@@ -1,8 +1,12 @@
-🩺 Diabetes Prediction App
-A machine learning web application built with Streamlit that predicts whether a patient is at high or low risk of diabetes based on key health metrics.
+🩺 Diabetes Prediction App 
+A machine learning web application built with Streamlit that predicts whether a patient is at high or low risk of diabetes based on key health 
+metrics.
+
 
 🔍 Overview
-This project uses a Logistic Regression model trained on the PIMA Indians Diabetes Dataset to predict diabetes risk. The user enters patient health data through a simple web interface, and the app returns an instant prediction.
+This project uses a Logistic Regression model trained on the PIMA Indians Diabetes Dataset to predict diabetes risk. The user enters patient 
+health data through a simple web interface, and the app returns an instant prediction.
+
 
 🚀Features
 - Clean and simple web UI built with Streamlit
@@ -10,6 +14,7 @@ This project uses a Logistic Regression model trained on the PIMA Indians Diabet
 - Input validation with min/max ranges for each feature
 - Data scaled using MinMaxScaler before prediction
 - Pre-trained model loaded using Joblib
+
 
 🔮 How the Model Works
 - User enters 8 health parameters in the web interface
