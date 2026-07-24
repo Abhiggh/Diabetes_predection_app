@@ -1,4 +1,5 @@
 🩺 Diabetes Prediction App 
+
 A machine learning web application built with Streamlit that predicts whether a patient is at high or low risk of diabetes based on key health 
 metrics.
 
