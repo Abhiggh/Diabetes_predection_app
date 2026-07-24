@@ -26,5 +26,5 @@ health data through a simple web interface, and the app returns an instant predi
 - Result is displayed with a ✅ or ❌ on the screen
 
 
-
-
+App:
+https://diabetes-predection-app.streamlit.app/
