@@ -1,4 +1,5 @@
-🩺 Diabetes Prediction App 
+<h1 align="center">🩺 Diabetes Prediction App</h1>
+<p align="center"> <a href="https://diabetes-predection-app.streamlit.app/"><strong>🚀 Launch App</strong></a></p>
 
 A machine learning web application built with Streamlit that predicts whether a patient is at high or low risk of diabetes based on key health 
 metrics.
@@ -28,6 +29,3 @@ health data through a simple web interface, and the app returns an instant predi
 - Model predicts 1 (High Risk) or 0 (Low Risk)
 - Result is displayed with a ✅ or ❌ on the screen
 
-
-App:
-https://diabetes-predection-app.streamlit.app/
